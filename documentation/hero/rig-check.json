@@ -1,0 +1,62 @@
+{
+  "checks": [
+    {
+      "name": "Script",
+      "wristErrorInPixels": [
+        0.00001838333570858305,
+        0.000018790726016388486
+      ]
+    },
+    {
+      "name": "Shoot",
+      "wristErrorInPixels": [
+        0.000014098553422723973,
+        0.00003521188495400517
+      ]
+    },
+    {
+      "name": "Edit",
+      "wristErrorInPixels": [
+        0.000009399083562692277,
+        0.000014968932910106686
+      ]
+    },
+    {
+      "name": "Post",
+      "wristErrorInPixels": [
+        0.000009399083562692277,
+        0.00002287765018450125
+      ]
+    },
+    {
+      "name": "Reach",
+      "wristErrorInPixels": [
+        0.00003451487159707717,
+        0.00005212950742095129
+      ]
+    }
+  ],
+  "layouts": [
+    {
+      "viewport": 1440,
+      "docWidth": 1440,
+      "headingRight": 560.71875,
+      "columnRight": 674.8125,
+      "transportFont": "12.24px"
+    },
+    {
+      "viewport": 390,
+      "docWidth": 390,
+      "headingRight": 302.828125,
+      "columnRight": 370,
+      "transportFont": "12px"
+    },
+    {
+      "viewport": 360,
+      "docWidth": 360,
+      "headingRight": 302.828125,
+      "columnRight": 340,
+      "transportFont": "12px"
+    }
+  ]
+}

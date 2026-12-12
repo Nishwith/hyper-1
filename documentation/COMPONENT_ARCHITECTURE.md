@@ -1,0 +1,2 @@
+# Sample architecture
+The Vite entry selects the home or enquiry route. Both share a sample-local masthead and contact footer. The home composes a scoped SVG/GSAP hero and the editorial sections. The latter read versioned JSON directly. The enquiry page uses the canonical validation and same-origin demo handler. Only approved source and original sample assets ship to the browser. Documentation, concept art and QA recordings stay outside the public bundle.

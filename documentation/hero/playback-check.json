@@ -1,0 +1,13 @@
+{
+  "frames": 958,
+  "elapsedMs": 16014.699999997765,
+  "maxWristErrorCssPx": 0.00012178864848038935,
+  "maxWristOutsideArtCssPx": 0,
+  "stages": {
+    "Script": 242,
+    "Shoot": 179,
+    "Edit": 180,
+    "Post": 177,
+    "Reach": 180
+  }
+}

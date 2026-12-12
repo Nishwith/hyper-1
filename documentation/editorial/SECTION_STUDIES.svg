@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 920" role="img" aria-labelledby="title desc">
+<title id="title">The Creative Playground · interior section studies</title>
+<desc id="desc">Original composition studies for a typographic pull quote, a type-only project cover and archive, and a pair of original founder portraits. The mobile sequence keeps headlines, controls and source metadata together.</desc>
+<defs><pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#161616"/></pattern></defs>
+<rect width="1280" height="920" fill="#F5F2EB"/>
+<g font-family="Arial,sans-serif" fill="#161616">
+<text x="52" y="57" font-size="16">HYPERDRIVE X MEDIA</text>
+<text x="1228" y="57" text-anchor="end" font-size="16">CREATIVITY IN MOTION / SECTION STUDIES</text>
+<path d="M52 78h1176" stroke="#161616"/>
+<text x="52" y="124" font-size="14">01 / MANIFESTO</text>
+<text x="240" y="154" font-size="48" font-weight="700" letter-spacing="-2">Most brands don’t have a</text>
+<text x="240" y="206" font-size="48" font-weight="700" letter-spacing="-2">visibility problem. They have</text>
+<text x="240" y="260" font-size="48" font-weight="700" letter-spacing="-2">a <tspan fill="#2845FF" font-family="Georgia,serif" font-style="italic">sameness</tspan> problem.</text>
+<path d="M276 269q80-12 204-7" stroke="#2845FF" fill="none" stroke-width="4"/>
+<rect y="312" width="1280" height="340" fill="#161616"/>
+<text x="52" y="354" font-size="14" fill="#F5F2EB">02 / THE WORK ARCHIVE</text>
+<g transform="translate(52 384)"><rect width="460" height="223" fill="#FF6035"/><g transform="rotate(-11 230 112)"><path d="M30 50h398m-398 135h398" stroke="#161616"/><text x="28" y="114" font-size="65" font-weight="700" letter-spacing="-5">SUV</text><text x="28" y="165" font-size="64" font-weight="700" letter-spacing="-5">showcase</text></g><text x="407" y="28" font-size="12">REEL</text></g>
+<g fill="#F5F2EB" font-size="25"><text x="552" y="418">SUV showcase</text><text x="552" y="469">Behind the wheel</text><text x="552" y="520">Red-carpet car event</text><text x="552" y="571">Off-road shoot</text></g>
+<g stroke="#777"><path d="M552 433h658m-658 51h658m-658 51h658m-658 51h658"/></g>
+<text x="1185" y="418" fill="#C9FA64" font-size="28">↗</text>
+<text x="52" y="700" font-size="14">03 / FOUNDER SPREAD</text>
+<g transform="translate(52 722)"><rect width="126" height="157" fill="#FF6035"/><rect x="10" y="10" width="106" height="137" fill="url(#dots)"/><text x="150" y="56" font-size="36" font-weight="700" letter-spacing="-2">Akhil Shaik</text><text x="150" y="86" font-size="16">Photography &amp; Visual Direction</text><path d="M150 107h258m-258 13h208" stroke="#777"/></g>
+<g transform="translate(660 738)"><rect width="112" height="141" fill="#C9FA64"/><rect x="10" y="10" width="92" height="121" fill="url(#dots)"/><text x="140" y="54" font-size="36" font-weight="700" letter-spacing="-2">Eshwar Bolegar</text><text x="140" y="84" font-size="16">Content &amp; Marketing</text><path d="M140 105h258m-258 13h208" stroke="#777"/></g>
+</g></svg>
